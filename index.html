@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxImóveis - Sua Casa dos Sonhos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">LUX IMÓVEIS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#vitrine">Imóveis</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#depoimentos">Depoimentos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Banner -->
+    <header class="hero-section text-white text-center d-flex align-items-center" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('img/banner.jpg') center/cover; height: 60vh;">
+        <div class="container">
+            <h1 class="display-3 fw-bold">Encontre o seu refúgio de luxo</h1>
+            <p class="lead">As melhores propriedades nas localizações mais exclusivas.</p>
+            <a href="#vitrine" class="btn btn-primary btn-lg mt-3">Ver Catálogo</a>
+        </div>
+    </header>
+
+    <!-- Vitrine -->
+    <section id="vitrine" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Nossos Imóveis</h2>
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="img/house1.jpg" class="card-img-top" alt="Mansão Contemporânea" style="height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Mansão Contemporânea</h5>
+                            <p class="card-text text-muted">Design moderno com vista panorâmica para o mar e acabamento em mármore.</p>
+                            <h6 class="text-primary fw-bold mb-3">R$ 4.500.000</h6>
+                            <a href="selecionado.html?id=1" class="btn btn-outline-dark w-100">Ver detalhes</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="img/house2.jpg" class="card-img-top" alt="Residência Minimalista" style="height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Residência Minimalista</h5>
+                            <p class="card-text text-muted">Conceito aberto, integração total com a natureza e piscina infinita.</p>
+                            <h6 class="text-primary fw-bold mb-3">R$ 3.200.000</h6>
+                            <a href="selecionado.html?id=2" class="btn btn-outline-dark w-100">Ver detalhes</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="img/house3.jpg" class="card-img-top" alt="Villa Mediterrânea" style="height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Villa Mediterrânea</h5>
+                            <p class="card-text text-muted">Arquitetura clássica com toques modernos em condomínio fechado.</p>
+                            <h6 class="text-primary fw-bold mb-3">R$ 5.800.000</h6>
+                            <a href="selecionado.html?id=3" class="btn btn-outline-dark w-100">Ver detalhes</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="img/house4.jpg" class="card-img-top" alt="Refúgio Urbano" style="height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Refúgio Urbano</h5>
+                            <p class="card-text text-muted">Luxo no centro da cidade com segurança 24h e automação completa.</p>
+                            <h6 class="text-primary fw-bold mb-3">R$ 2.900.000</h6>
+                            <a href="selecionado.html?id=4" class="btn btn-outline-dark w-100">Ver detalhes</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 5 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="img/house5.jpg" class="card-img-top" alt="Estate de Campo" style="height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Estate de Campo</h5>
+                            <p class="card-text text-muted">Amplo terreno com pomar, quadra de tênis e heliponto privativo.</p>
+                            <h6 class="text-primary fw-bold mb-3">R$ 7.500.000</h6>
+                            <a href="selecionado.html?id=5" class="btn btn-outline-dark w-100">Ver detalhes</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">O que nossos clientes dizem</h2>
+            <div class="row text-center">
+                <div class="col-md-4 mb-4">
+                    <div class="p-4 border rounded shadow-sm">
+                        <p class="fst-italic">"O atendimento da Lux Imóveis foi impecável. Encontramos a casa perfeita para nossa família em tempo recorde."</p>
+                        <footer class="blockquote-footer mt-2">Ricardo Santos</footer>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="p-4 border rounded shadow-sm">
+                        <p class="fst-italic">"Profissionalismo e transparência em cada etapa do processo. Recomendo fortemente para quem busca exclusividade."</p>
+                        <footer class="blockquote-footer mt-2">Mariana Oliveira</footer>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="p-4 border rounded shadow-sm">
+                        <p class="fst-italic">"As fotos são fiéis à realidade, e o suporte pós-venda superou todas as minhas expectativas."</p>
+                        <footer class="blockquote-footer mt-2">André Luiz</footer>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Lux Imóveis. Todos os direitos reservados.</p>
+            <div class="mt-2">
+                <a href="#" class="text-white text-decoration-none mx-2">Instagram</a>
+                <a href="#" class="text-white text-decoration-none mx-2">Facebook</a>
+                <a href="#" class="text-white text-decoration-none mx-2">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
